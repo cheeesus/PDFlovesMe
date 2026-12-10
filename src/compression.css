@@ -1,0 +1,26 @@
+.tool-tabs{display:flex;gap:8px;margin-top:24px}
+.tool-tabs button{height:38px;padding:0 14px;display:flex;align-items:center;gap:8px;border:1px solid #e6e6eb;border-radius:7px;background:#fff;color:#666873;font-size:11px;font-weight:600}
+.tool-tabs button.selected{border-color:#f0b8bc;background:#fff5f5;color:var(--red)}
+.compression-panel{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:9px;background:#fdfdfe}
+.compression-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.compression-modes button{min-height:91px;padding:12px;display:flex;align-items:flex-start;flex-direction:column;gap:6px;border:1px solid #e7e7ec;border-radius:7px;background:#fff;color:#737580;text-align:left}
+.compression-modes button svg{color:#8e909a}
+.compression-modes button strong{color:#41424c;font-size:11px}
+.compression-modes button span{font-size:10px;line-height:1.45}
+.compression-modes button.selected{border-color:#efb9bd;background:#fff8f8}
+.compression-modes button.selected svg,.compression-modes button.selected strong{color:var(--red)}
+.compression-control{max-width:480px;margin-top:17px}
+.compression-control label{display:flex;justify-content:space-between;color:#565762;font-size:11px;font-weight:600}
+.compression-control label strong{color:var(--red)}
+.compression-control input{width:100%;margin:12px 0 0;accent-color:var(--red)}
+.compression-control p,.compression-note{margin:7px 0 0;color:#858692;font-size:10px;line-height:1.55}
+.compression-results{max-width:1150px;width:calc(100% - 56px);margin:14px auto 28px;padding:14px;border:1px solid #dcefe7;border-radius:9px;background:#fff}
+.compression-results-heading{display:flex;align-items:center;gap:10px;padding-bottom:11px}
+.compression-results-heading>div{display:flex;flex-direction:column;gap:3px;flex:1}
+.compression-results-heading strong,.compression-result strong{font-size:11px;color:#315f4d}
+.compression-results-heading>div span,.compression-result span{font-size:10px;color:#858c89}
+.compression-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #edf2ef}
+.compression-result>div{min-width:0;display:flex;flex-direction:column;gap:4px}
+.compression-result strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#41424c}
+.compression-result a{flex:none;color:var(--green);font-size:10px;font-weight:700}
+@media(max-width:650px){.tool-tabs{margin-top:17px}.compression-panel{padding:11px}.compression-modes{grid-template-columns:1fr;gap:7px}.compression-modes button{min-height:0;display:grid;grid-template-columns:20px 1fr;column-gap:8px;padding:10px}.compression-modes button svg{grid-row:span 2}.compression-modes button strong,.compression-modes button span{align-self:center}.compression-results{width:calc(100% - 32px);padding:11px}.compression-results-heading{flex-wrap:wrap}.compression-results-heading .restart-button{margin-left:auto}}
